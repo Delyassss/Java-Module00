@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class PrimeNumber
+public class Program
 {
     public static void main(String args[])
     {
@@ -29,6 +29,7 @@ public class PrimeNumber
         }
         if (track == 2)
         {
+            numberofiteraction++;
             System.out.println("Prime Number " +  numberofiteraction);
         }
     }
